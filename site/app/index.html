@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#F3FBEF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Forkful">
+<title>Forkful</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up week of meals. Estimates come from a small built-in list, not an AI, and changes stay in this tab. <a href="../">About Forkful</a></div>
+
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Forkful" width="200" height="70">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+
+<div id="shell" class="shell" hidden>
+  <header class="top"><a class="brand" href="#/"><img src="../logo.svg" alt="Forkful" width="118" height="42"></a></header>
+  <main id="main" tabindex="-1"></main>
+  <nav class="tabs" aria-label="Main">
+    <a href="#/" data-nav="day"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>Today</a>
+    <a href="#/log" data-nav="log" class="log-tab"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Log a meal</a>
+    <a href="#/week" data-nav="week"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M10 20V6M15 20v-7M20 20V9"/></svg>Week</a>
+    <a href="#/settings" data-nav="settings"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg>Settings</a>
+  </nav>
+</div>
+
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

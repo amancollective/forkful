@@ -1,0 +1,34 @@
+name: Something's broken
+description: Forkful isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Logging a meal by photo
+        - Logging a meal by typing
+        - The estimates
+        - The day and week summaries
+        - Installing it on a phone
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say what you logged, what Forkful estimated and what you expected, and which phone and browser you used. Never paste your API key. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Render, Docker, my own Mac

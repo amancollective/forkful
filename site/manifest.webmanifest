@@ -1,0 +1,14 @@
+{
+  "name": "Forkful",
+  "short_name": "Forkful",
+  "description": "Log a meal with a photo or a sentence, and see your day and week at a glance.",
+  "start_url": "./app/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3FBEF",
+  "theme_color": "#F3FBEF",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
